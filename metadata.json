@@ -1,0 +1,6 @@
+{
+  "name": "Toshkent V",
+  "description": "Toshkent bo'ylab ochiq dunyo 3D jangovar o'yin: Amir Temur xiyoboni, Teleminora, o'zbek mashinalari va dinamik kun-tun sikli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
